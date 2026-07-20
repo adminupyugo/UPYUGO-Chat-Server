@@ -16,20 +16,29 @@ const VerticalTemplate = ({ children }: VerticalTemplateProps) => {
 	const customBackground = useAssetWithDarkModePath('background');
 
 	return (
-		<VerticalWizardLayout
-			background={customBackground}
-			logo={!hideLogo && customLogo ? <Box is='img' maxHeight='x40' marginInline='neg-x8' src={customLogo} alt='Logo' /> : <></>}
-		>
-			<VerticalWizardLayoutTitle>
-				<RegisterTitle />
-			</VerticalWizardLayoutTitle>
-			<LoginPoweredBy />
-			{children}
-			<VerticalWizardLayoutFooter>
-				<LoginTerms />
-				<LoginSwitchLanguageFooter />
-			</VerticalWizardLayoutFooter>
-		</VerticalWizardLayout>
+		<Box className='upyugo-login-shell'>
+			<VerticalWizardLayout
+				forceDarkMode
+				background={customBackground}
+				logo={
+					!hideLogo && customLogo ? (
+						<Box is='img' className='upyugo-login-logo' maxHeight='x40' marginInline='neg-x8' src={customLogo} alt='UPYUGO Chat' />
+					) : (
+						<></>
+					)
+				}
+			>
+				<VerticalWizardLayoutTitle>
+					<RegisterTitle />
+				</VerticalWizardLayoutTitle>
+				<LoginPoweredBy />
+				<Box className='upyugo-login-card'>{children}</Box>
+				<VerticalWizardLayoutFooter>
+					<LoginTerms />
+					<LoginSwitchLanguageFooter />
+				</VerticalWizardLayoutFooter>
+			</VerticalWizardLayout>
+		</Box>
 	);
 };
 

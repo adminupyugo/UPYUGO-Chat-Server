@@ -1,7 +1,8 @@
 {
-	"name": "Rocket.Chat",
-	"short_name": "Rocket.Chat",
-	"background_color": "#fff",
+	"name": "UPYUGO Chat",
+	"short_name": "UPYUGO Chat",
+	"background_color": "#030a15",
+	"theme_color": "#071426",
 	"icons": [
 		{
 			"src": "/assets/favicon_192.png",

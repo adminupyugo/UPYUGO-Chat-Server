@@ -25,7 +25,7 @@ type IRocketChatAssetsConfig = Record<keyof IRocketChatAssets, IRocketChatAsset 
 const assets: IRocketChatAssetsConfig = {
 	logo: {
 		label: 'logo (svg, png, jpg)',
-		defaultUrl: 'images/logo/logo.svg',
+		defaultUrl: 'images/upyugo/logo.svg',
 		constraints: {
 			type: 'image',
 			extensions: ['svg', 'png', 'jpg', 'jpeg'],
@@ -37,7 +37,7 @@ const assets: IRocketChatAssetsConfig = {
 	},
 	logo_dark: {
 		label: 'logo - dark theme (svg, png, jpg)',
-		defaultUrl: 'images/logo/logo_dark.svg',
+		defaultUrl: 'images/upyugo/logo-dark.svg',
 		constraints: {
 			type: 'image',
 			extensions: ['svg', 'png', 'jpg', 'jpeg'],
@@ -45,6 +45,7 @@ const assets: IRocketChatAssetsConfig = {
 	},
 	background: {
 		label: 'login background (svg, png, jpg)',
+		defaultUrl: 'images/upyugo/login-background.svg',
 		constraints: {
 			type: 'image',
 			extensions: ['svg', 'png', 'jpg', 'jpeg'],
@@ -52,6 +53,7 @@ const assets: IRocketChatAssetsConfig = {
 	},
 	background_dark: {
 		label: 'login background - dark theme (svg, png, jpg)',
+		defaultUrl: 'images/upyugo/login-background.svg',
 		constraints: {
 			type: 'image',
 			extensions: ['svg', 'png', 'jpg', 'jpeg'],
@@ -67,7 +69,7 @@ const assets: IRocketChatAssetsConfig = {
 	},
 	favicon: {
 		label: 'favicon (svg)',
-		defaultUrl: 'images/logo/icon.svg',
+		defaultUrl: 'images/upyugo/mark.svg',
 		constraints: {
 			type: 'image',
 			extensions: ['svg'],
@@ -75,7 +77,7 @@ const assets: IRocketChatAssetsConfig = {
 	},
 	favicon_16: {
 		label: 'favicon 16x16 (png)',
-		defaultUrl: 'images/logo/favicon-16x16.png',
+		defaultUrl: 'images/upyugo/favicon-16x16.png',
 		constraints: {
 			type: 'image',
 			extensions: ['png'],
@@ -85,7 +87,7 @@ const assets: IRocketChatAssetsConfig = {
 	},
 	favicon_32: {
 		label: 'favicon 32x32 (png)',
-		defaultUrl: 'images/logo/favicon-32x32.png',
+		defaultUrl: 'images/upyugo/favicon-32x32.png',
 		constraints: {
 			type: 'image',
 			extensions: ['png'],
@@ -95,7 +97,7 @@ const assets: IRocketChatAssetsConfig = {
 	},
 	favicon_192: {
 		label: 'android-chrome 192x192 (png)',
-		defaultUrl: 'images/logo/android-chrome-192x192.png',
+		defaultUrl: 'images/upyugo/android-chrome-192x192.png',
 		constraints: {
 			type: 'image',
 			extensions: ['png'],
@@ -105,7 +107,7 @@ const assets: IRocketChatAssetsConfig = {
 	},
 	favicon_512: {
 		label: 'android-chrome 512x512 (png)',
-		defaultUrl: 'images/logo/android-chrome-512x512.png',
+		defaultUrl: 'images/upyugo/android-chrome-512x512.png',
 		constraints: {
 			type: 'image',
 			extensions: ['png'],
@@ -115,7 +117,7 @@ const assets: IRocketChatAssetsConfig = {
 	},
 	touchicon_180: {
 		label: 'apple-touch-icon 180x180 (png)',
-		defaultUrl: 'images/logo/apple-touch-icon.png',
+		defaultUrl: 'images/upyugo/apple-touch-icon.png',
 		constraints: {
 			type: 'image',
 			extensions: ['png'],
@@ -125,7 +127,7 @@ const assets: IRocketChatAssetsConfig = {
 	},
 	touchicon_180_pre: {
 		label: 'apple-touch-icon-precomposed 180x180 (png)',
-		defaultUrl: 'images/logo/apple-touch-icon-precomposed.png',
+		defaultUrl: 'images/upyugo/apple-touch-icon-precomposed.png',
 		constraints: {
 			type: 'image',
 			extensions: ['png'],
@@ -135,7 +137,7 @@ const assets: IRocketChatAssetsConfig = {
 	},
 	tile_70: {
 		label: 'mstile 70x70 (png)',
-		defaultUrl: 'images/logo/mstile-70x70.png',
+		defaultUrl: 'images/upyugo/mstile-70x70.png',
 		constraints: {
 			type: 'image',
 			extensions: ['png'],
@@ -145,7 +147,7 @@ const assets: IRocketChatAssetsConfig = {
 	},
 	tile_144: {
 		label: 'mstile 144x144 (png)',
-		defaultUrl: 'images/logo/mstile-144x144.png',
+		defaultUrl: 'images/upyugo/mstile-144x144.png',
 		constraints: {
 			type: 'image',
 			extensions: ['png'],
@@ -155,7 +157,7 @@ const assets: IRocketChatAssetsConfig = {
 	},
 	tile_150: {
 		label: 'mstile 150x150 (png)',
-		defaultUrl: 'images/logo/mstile-150x150.png',
+		defaultUrl: 'images/upyugo/mstile-150x150.png',
 		constraints: {
 			type: 'image',
 			extensions: ['png'],
@@ -165,7 +167,7 @@ const assets: IRocketChatAssetsConfig = {
 	},
 	tile_310_square: {
 		label: 'mstile 310x310 (png)',
-		defaultUrl: 'images/logo/mstile-310x310.png',
+		defaultUrl: 'images/upyugo/mstile-310x310.png',
 		constraints: {
 			type: 'image',
 			extensions: ['png'],
@@ -175,7 +177,7 @@ const assets: IRocketChatAssetsConfig = {
 	},
 	tile_310_wide: {
 		label: 'mstile 310x150 (png)',
-		defaultUrl: 'images/logo/mstile-310x150.png',
+		defaultUrl: 'images/upyugo/mstile-310x150.png',
 		constraints: {
 			type: 'image',
 			extensions: ['png'],
@@ -185,7 +187,7 @@ const assets: IRocketChatAssetsConfig = {
 	},
 	safari_pinned: {
 		label: 'safari pinned tab (svg)',
-		defaultUrl: 'images/logo/safari-pinned-tab.svg',
+		defaultUrl: 'images/upyugo/mark.svg',
 		constraints: {
 			type: 'image',
 			extensions: ['svg'],
@@ -389,12 +391,12 @@ export async function addAssetToSetting(asset: string, value: IRocketChatAsset, 
 	}
 }
 
-void (async () => {
+export const registerAssets = async (): Promise<void> => {
 	for (const key of Object.keys(assets)) {
 		const { wizard, settingOptions, ...value } = getAssetByKey(key);
 		await addAssetToSetting(key, value, { ...settingOptions, wizard });
 	}
-})();
+};
 
 Meteor.startup(() => {
 	setTimeout(() => {

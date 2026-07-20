@@ -22,24 +22,33 @@ const HorizontalTemplate = ({ children }: HorizontalTemplateProps) => {
 	const customBackground = useAssetWithDarkModePath('background');
 
 	return (
-		<HorizontalWizardLayout
-			background={customBackground}
-			logo={!hideLogo && customLogo ? <Box is='img' maxHeight='x40' marginInline='neg-x8' src={customLogo} alt='Logo' /> : <></>}
-		>
-			<HorizontalWizardLayoutAside>
-				<HorizontalWizardLayoutTitle>
-					<RegisterTitle />
-				</HorizontalWizardLayoutTitle>
-				<LoginPoweredBy />
-			</HorizontalWizardLayoutAside>
-			<HorizontalWizardLayoutContent>
-				{children}
-				<HorizontalWizardLayoutFooter>
-					<LoginTerms />
-					<LoginSwitchLanguageFooter />
-				</HorizontalWizardLayoutFooter>
-			</HorizontalWizardLayoutContent>
-		</HorizontalWizardLayout>
+		<Box className='upyugo-login-shell'>
+			<HorizontalWizardLayout
+				forceDarkMode
+				background={customBackground}
+				logo={
+					!hideLogo && customLogo ? (
+						<Box is='img' className='upyugo-login-logo' maxHeight='x40' marginInline='neg-x8' src={customLogo} alt='UPYUGO Chat' />
+					) : (
+						<></>
+					)
+				}
+			>
+				<HorizontalWizardLayoutAside>
+					<HorizontalWizardLayoutTitle>
+						<RegisterTitle />
+					</HorizontalWizardLayoutTitle>
+					<LoginPoweredBy />
+				</HorizontalWizardLayoutAside>
+				<HorizontalWizardLayoutContent>
+					<Box className='upyugo-login-card'>{children}</Box>
+					<HorizontalWizardLayoutFooter>
+						<LoginTerms />
+						<LoginSwitchLanguageFooter />
+					</HorizontalWizardLayoutFooter>
+				</HorizontalWizardLayoutContent>
+			</HorizontalWizardLayout>
+		</Box>
 	);
 };
 

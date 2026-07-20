@@ -4,6 +4,7 @@ import { memo } from 'react';
 import { useTranslation } from 'react-i18next';
 
 import SidebarRoomList from './RoomList';
+import SidebarBrand from './SidebarBrand';
 import SidebarFooter from './footer';
 import BannerSection from './sections/BannerSection';
 import NowPlayingSection from './sections/NowPlayingSection';
@@ -20,6 +21,7 @@ const Sidebar = () => {
 				.filter(Boolean)
 				.join(' ')}
 		>
+			<SidebarBrand />
 			<BannerSection />
 			<SidebarRoomList />
 			<NowPlayingSection />

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">UPYUGO Chat</title>
+  <defs>
+    <linearGradient id="accent" x1="10" y1="8" x2="54" y2="56" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#35F2DF"/>
+      <stop offset="1" stop-color="#08AFC4"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="18" fill="#071426"/>
+  <path d="M16 17v17c0 10.2 6.2 16 16 16s16-5.8 16-16V17h-9v17c0 5.2-2.2 7.8-7 7.8s-7-2.6-7-7.8V17h-9Z" fill="url(#accent)"/>
+  <path d="m42 13 8 4-8 4v-8Z" fill="#EAF7F7"/>
+</svg>

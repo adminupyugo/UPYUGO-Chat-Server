@@ -1,8 +1,7 @@
+import { Box } from '@rocket.chat/fuselage';
 import { useSetting } from '@rocket.chat/ui-contexts';
-import { Trans } from 'react-i18next';
 
 export const RegisterTitle = () => {
-	const siteName = useSetting('Site_Name', 'Rocket.Chat');
 	const hideTitle = useSetting('Layout_Login_Hide_Title', false);
 
 	if (hideTitle) {
@@ -10,8 +9,16 @@ export const RegisterTitle = () => {
 	}
 
 	return (
-		<span id='welcomeTitle'>
-			<Trans i18nKey='registration.component.welcome'>Welcome to {siteName} workspace</Trans>
-		</span>
+		<Box id='welcomeTitle'>
+			<Box is='span' className='upyugo-login-eyebrow'>
+				ENTERPRISE COLLABORATION
+			</Box>
+			<Box is='span' className='upyugo-login-heading'>
+				Welcome to UPYUGO Chat
+			</Box>
+			<Box is='span' className='upyugo-login-copy'>
+				A secure, streamlined workspace for conversations that move business forward.
+			</Box>
+		</Box>
 	);
 };

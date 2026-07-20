@@ -1,14 +1,15 @@
 {
-    "name": "RocketChat",
-    "description": "The Ultimate Open Source WebChat Platform",
+	"name": "UPYUGO Chat",
+	"short_name": "UPYUGO Chat",
+	"description": "Secure enterprise collaboration by UPYUGO",
     "launch_path": "/",
     "icons": {
         "192": "/assets/favicon_192.png",
         "512": "/assets/favicon_512.png"
     },
     "developer": {
-        "name": "Rocket.Chat",
-        "url": "https://rocket.chat/"
+		"name": "UPYUGO",
+		"url": "https://upyugo.co.in/"
     },
     "fullscreen": "true",
     "chrome": {

@@ -12,7 +12,7 @@ export const createOmniSettings = () =>
 			public: true,
 		});
 
-		await this.add('Livechat_title', 'Rocket.Chat', {
+		await this.add('Livechat_title', 'UPYUGO Chat', {
 			type: 'string',
 			group: 'Omnichannel',
 			section: 'Livechat',
@@ -20,7 +20,7 @@ export const createOmniSettings = () =>
 			enableQuery: omnichannelEnabledQuery,
 		});
 
-		await this.add('Livechat_title_color', '#C1272D', {
+		await this.add('Livechat_title_color', '#16D9D2', {
 			type: 'color',
 			editor: SettingEditor.COLOR,
 			// allowedTypes: ['color', 'expression'],

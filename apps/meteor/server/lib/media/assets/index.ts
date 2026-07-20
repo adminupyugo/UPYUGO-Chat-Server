@@ -1,1 +1,1 @@
-export { RocketChatAssets, refreshClients } from './assets';
+export { registerAssets, RocketChatAssets, refreshClients } from './assets';

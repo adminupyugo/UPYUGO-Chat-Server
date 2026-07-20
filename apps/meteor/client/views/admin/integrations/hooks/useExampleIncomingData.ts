@@ -18,9 +18,9 @@ export function useExampleData({
 			text: 'Example message',
 			attachments: [
 				{
-					title: 'Rocket.Chat',
+					title: 'UPYUGO Chat',
 					title_link: 'https://rocket.chat',
-					text: 'Rocket.Chat, the best open source chat',
+					text: 'UPYUGO Chat, secure collaboration for focused teams',
 					image_url: imageUrl,
 					color: '#764FA5',
 				},

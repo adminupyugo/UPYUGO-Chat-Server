@@ -70,7 +70,7 @@ Meteor.startup(() => {
 		);
 	});
 
-	settings.watch<string>('Site_Name', (value = 'Rocket.Chat') => {
+	settings.watch<string>('Site_Name', (value = 'UPYUGO Chat') => {
 		const escapedValue = escapeHTML(value);
 		injectIntoHead(
 			'Site_Name',
@@ -159,11 +159,13 @@ injectIntoBody(
 </noscript>
 <div id="react-root">
 	<div class="page-loading" role="alert" aria-busy="true" aria-live="polite" aria-label="loading">
+		<img class="page-loading__logo" src="images/upyugo/logo-dark.svg" alt="UPYUGO Chat" />
 		<div class="loading__animation">
 			<div class="loading__animation__bounce"></div>
 			<div class="loading__animation__bounce"></div>
 			<div class="loading__animation__bounce"></div>
 		</div>
+		<div class="page-loading__label">Preparing your secure workspace</div>
 	</div>
 </div>
 `,
